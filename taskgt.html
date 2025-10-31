@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gradient Chart with Parent Classes</title>
+<style>
+  body {
+    background:lightgreen;
+    
+  }
+
+  h2 {
+  text-align: center;
+  color:black;
+  }
+
+  .child{
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 50px;
+    height: 200px;
+  }
+
+  .child div {
+    width: 50px;
+    border-radius: 10px;
+    transition: all 0.5s ease;
+  }
+
+  .parent1 { 
+    height: 170px; 
+    width:100px;
+    background-image: linear-gradient(red,green); 
+          }
+  .parent2 { 
+    height: 150px;
+     background-image: repeating-radial-gradient(darkblue 5%,pink 10%); 
+    }
+  .parent3 { 
+    height: 120px; 
+    background-image: conic-gradient(aqua,crimson);
+    animation-name: trans;
+    animation-duration: 5s;
+    animation-delay: 2s;
+    animation-iteration-count: infinite;
+        }
+        @keyframes trans{
+            from{
+                top:0;
+                left:0;
+                transform: rotate(360deg);
+            }
+            to{
+                top:700px;
+                left:300px;
+            }
+ }
+  .parent4 { 
+    height: 100px;
+    background: radial-gradient(yellow,pink,blue); 
+    transform: skew(160deg);
+}
+
+
+  .chart div:hover {
+    transform: scaleY(1.2);
+    background: (yellow,red);
+  }
+</style>
+</head>
+<body>
+
+<h2>Gradient and transform Chart</h2>
+
+<div class="child">
+  <div class="parent1"></div>
+  <div class="parent2"></div>
+  <div class="parent3"></div>
+  <div class="parent4"></div>
+</div>
+
+</body>
+</html>
